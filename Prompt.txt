@@ -1,0 +1,74 @@
+Prompt 1:
+
+Generate Python code to create synthetic e-commerce data. I need 5 CSV files: customers.csv, products.csv, orders.csv, order_items.csv, and payments.csv. Each file should contain realistic data, with 20-50 rows per file. The fields for each file are as follows:
+
+customers.csv: customer_id, name, email, phone
+
+products.csv: product_id, name, price, category
+
+orders.csv: order_id, customer_id, order_date
+
+order_items.csv: order_item_id, order_id, product_id, quantity
+
+payments.csv: payment_id, order_id, payment_method, amount
+
+
+
+
+Prompt 2:
+
+Write Python code to create a SQLite database and load data from the five generated CSV files (customers.csv, products.csv, orders.csv, order_items.csv, and payments.csv) into corresponding tables in the database. Ensure the tables have proper foreign key relationships."
+"The database should have the following tables and fields:
+
+customers: customer_id (Primary Key), name, email, phone
+
+products: product_id (Primary Key), name, price, category
+
+orders: order_id (Primary Key), customer_id (Foreign Key), order_date
+
+order_items: order_item_id (Primary Key), order_id (Foreign Key), product_id (Foreign Key), quantity
+
+payments: payment_id (Primary Key), order_id (Foreign Key), payment_method, amount
+
+
+
+Prompt 3:
+
+Write an SQL query to join the customers, orders, order_items, and products tables to show each customer’s total spending by product. Include the customer name, product name, and total amount spent on each product.
+
+
+Prompt 4:
+
+Please help me set up a new GitHub repository for this project. I need to initialize a Git repository, commit all files, and push the project to GitHub. I will be working with the following files:
+
+customers.csv
+
+products.csv
+
+orders.csv
+
+order_items.csv
+
+payments.csv
+
+data_loading.py (Python script to load data into SQLite)
+
+query.sql (SQL query to join tables and calculate spending)
+
+
+
+
+Prompt 5:
+
+Enhance this project by adding the following features:
+
+Create a data visualization script that shows the top-selling products. Use Python’s matplotlib or seaborn.
+
+Add some randomness to the synthetic data (e.g., randomly generate order dates, quantities, and payment methods).
+
+Implement a function that calculates the total number of orders for each customer and stores it in a new table.
+
+
+Prompt 6:
+
+I have completed my enhancements. Please commit and push all changes to the GitHub repository.
